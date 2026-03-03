@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Local AI Assistant Sidebar",
+  "version": "0.1.0",
+  "description": "Comet-style AI assistant sidebar that talks to a local backend.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:8787/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
